@@ -11,7 +11,7 @@ export const EMPLOYMENT: Record<SupportedLang, Employment[]> = {
       toMonth: "",
       duties: [
         "Full-stack vývoj webů a webových aplikací.",
-        "Nasazování a správa aplikací do produkčního prostředí.",
+        "Nasazování a správa aplikací v produkčním prostředí.",
         "Code review a kontrola kvality technických řešení.",
         "Dohled nad architekturou aplikací a standardy týmového vývoje.",
         "Konfigurace a údržba VPS, správa domén a DNS.",
@@ -40,7 +40,7 @@ export const EMPLOYMENT: Record<SupportedLang, Employment[]> = {
       toMonth: "srp",
       duties: [
         "Zpracování dispozic a požadavků klientů.",
-        "Kladení důrazu na preciznost a bezpečnost bankovních standardů.",
+        "Důsledné dodržování bankovních a bezpečnostních standardů.",
         "Zajištění administrativní podpory v rámci oddělení platebních karet.",
       ],
     },
@@ -102,7 +102,7 @@ export const EMPLOYMENT: Record<SupportedLang, Employment[]> = {
       toMonth: "Aug",
       duties: [
         "Processing client requests and banking instructions.",
-        "Maintaining high precision and adhering to banking security standards.",
+        "Strictly adhering to banking and security standards.",
         "Providing administrative support within the Payment Cards department.",
       ],
     },
