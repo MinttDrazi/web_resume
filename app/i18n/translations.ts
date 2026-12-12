@@ -29,7 +29,7 @@ export const cs = {
   },
   intro: {
     role: "Full-stack Developer & Tech lead",
-    bio: "Jsem fullstack developer se 6 lety zkušeností v IT. Soustředím se na kompletní vývoj moderních webů a webových aplikací. Baví mě jak implementace UI/UX, tak psaní backendu. Rád se učím nové věci a zkouším nové postupy a technologie. V současnosti dokončuji magisterské studium oboru Vývoj informačních systémů na VŠE.",
+    bio: "Jsem full-stack developer se 6 lety zkušeností v IT, zaměřený na komplexní vývoj moderních webů a webových aplikací. Mám zkušenosti s frontendovým i backendovým vývojem, od implementace UI/UX až po technické řešení aplikací. Jsem motivovaný týmový hráč, který se rád učí nové technologie, rozvíjí své dovednosti a hledá příležitosti k dalšímu profesnímu růstu. V současnosti dokončuji magisterské studium oboru Vývoj informačních systémů na VŠE.",
   },
 };
 
@@ -64,7 +64,7 @@ export const en: Translations = {
   },
   intro: {
     role: "Full-stack Developer & Tech lead",
-    bio: "I am a full-stack developer with 6 years of experience in IT. I focus on end-to-end development of modern websites and web applications. I enjoy both UI/UX implementation and backend development. I like learning new things and exploring new approaches and technologies. I am currently completing my Master's degree in Information Systems Development at the Prague University of Economics and Business (VŠE).",
+    bio: "I am a full-stack developer with 6 years of experience in IT, focused on end-to-end development of modern websites and web applications. I have experience in both frontend and backend development, from UI/UX implementation to technical solutions for applications. I am a motivated team player who enjoys learning new technologies, developing my skills, and seeking opportunities for further professional growth. I am currently completing my Master's degree in Information Systems Development at the Prague University of Economics and Business (VŠE).",
   },
 };
 
