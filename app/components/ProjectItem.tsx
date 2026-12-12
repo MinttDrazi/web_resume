@@ -43,6 +43,7 @@ export default function ProjectItem({ project }: ProjectItemProps) {
 
       <img
         src={project.image}
+        alt={project.name}
         className="outline-blush/50 outline-4 order-first lg:order-0 rounded-xl"
       />
     </div>
