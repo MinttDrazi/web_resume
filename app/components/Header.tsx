@@ -12,7 +12,7 @@ export default function Header() {
         to={`/${lang}`}
         className="hidden sm:flex items-center gap-0.5 print:hidden"
       >
-        <img src="/web_resume/icon.svg" className="size-6" />
+        <img src="/web_resume/icon.svg" alt="MD logo" className="size-6" />
         <Text size={"xl"} className="font-bold tracking-wider">
           MD
         </Text>

@@ -13,8 +13,20 @@ import Photo from "~/views/Photo";
 export function meta({ params }: Route.MetaArgs) {
   const lang = supportedLang.find((l) => l === params.lang) ?? DEFAULT_LANG;
   const t = translations[lang];
+  const title = `${import.meta.env.VITE_FULL_NAME} | ${t.nav.resume}`;
+  const description = t.intro.bio;
 
-  return [{ title: `${import.meta.env.VITE_FULL_NAME} | ${t.nav.resume}` }];
+  return [
+    { title },
+    { name: "description", content: description },
+    { property: "og:title", content: title },
+    { property: "og:description", content: description },
+    { property: "og:type", content: "profile" },
+    {
+      property: "og:image",
+      content: "https://minttdrazi.github.io/web_resume/photo.jpg",
+    },
+  ];
 }
 
 export default function Resume() {
