@@ -4,7 +4,7 @@ export const EMPLOYMENT: Record<SupportedLang, Employment[]> = {
   cs: [
     {
       company: "flowstate agency s.r.o.",
-      position: "Full-stack Developer & Tech lead",
+      position: "Full-stack Developer & Tech Lead",
       fromYear: 2020,
       fromMonth: "zář",
       toYear: "současnost",

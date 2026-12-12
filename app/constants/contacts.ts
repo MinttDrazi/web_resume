@@ -7,7 +7,7 @@ export const getContactInfo = (t: Translations) => [
     link: "https://www.linkedin.com/in/martin-ditz-3b701029a/",
   },
   {
-    title: "Github",
+    title: "GitHub",
     text: "minttdrazi",
     link: "https://github.com/MinttDrazi",
   },
